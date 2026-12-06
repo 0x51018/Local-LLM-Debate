@@ -1,6 +1,6 @@
 # Local LLM Debate Pipeline
 
-This repository contains a local debate pipeline that runs multiple LLM roles through Ollama.
+This local Python experiment uses Ollama to run a debate between two model roles and a moderator. It produces a timestamped transcript and supports Korean and English. Run it from a terminal with the models installed locally.
 
 - `debate.py`: Korean version
 - `debate_en.py`: English version
@@ -13,6 +13,10 @@ Both scripts run the same debate flow:
 4. Final closing statements
 5. Self and opponent evaluation
 6. Final winner consensus
+
+The example below is from a one-round run with a single local model playing all three roles.
+
+![Terminal output from a local Ollama debate, showing the model settings and opening argument](docs/images/local-debate.png)
 
 ## Requirements
 
